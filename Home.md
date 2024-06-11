@@ -92,3 +92,11 @@ For any inquiries or feedback, please contact:
 - [alahamadneh35@gmail.com](mailto:alahamadneh35@gmail.com)
 - [Khaled.sholi2@gmail.com](mailto:Khaled.sholi2@gmail.com)
 
+# Authors
+
+- [Ibrahim-Asad](https://github.com/Ibrahim-Asad)
+- [Ala-Hamadneh](https://github.com/Ala-Hamadneh)
+- [KhaledSaadeh2](https://github.com/KhaledSaadeh2)
+
+
+Copyright © 2024 GreenThumb. All rights reserved.
