@@ -1,6 +1,6 @@
 # GreenThumb - Empowering Urban Gardening and Sustainable Living
 
-![GreenThumb Logo](images/greenthumb-logo.png)
+![image](https://github.com/Ibrahim-Asad/GreenThumb-RESTful-API/assets/145121314/06fd0cae-7334-40d2-9729-476b31385da8)
 
 Welcome to the GreenThumb project! This wiki provides detailed documentation to help you understand and contribute to the GreenThumb platform, which aims to promote urban gardening and sustainable living.
 
