@@ -10,40 +10,46 @@ GreenThumb is built using a layered architecture, which includes the following l
 ## Diagrams
 
 ### High-Level Architecture
-- src
-  - main
-    - java
-      - com
-        - greenthumb
-          - config
-          - controller
-            - external_api
-          - exception
-          - model
-            - dto
-            - entity
-            - mapper
-          - repository
-          - security
-            - config
-            - controller
-            - model
-              - dto
-              - entity
-              - mapper
-            - repository
-            - service
-              - impl
-          - service
-            - external_api
-            - impl
-    - db
-      - migration
-- resources
-  - db
-    - migration
-  - static
-  - templates
+<div class="code-container">
+<pre id="code-to-copy">
++---src
+|   +---main
+|   |   +---java
+|   |   |   +---com
+|   |   |   |   \---greenthumb
+|   |   |   |       +---config
+|   |   |   |       +---controller
+|   |   |   |       |   \---external_api
+|   |   |   |       +---exception
+|   |   |   |       +---model
+|   |   |   |       |   +---dto
+|   |   |   |       |   +---entity
+|   |   |   |       |   \---mapper
+|   |   |   |       +---repository
+|   |   |   |       +---security
+|   |   |   |       |   +---config
+|   |   |   |       |   +---controller
+|   |   |   |       |   +---model
+|   |   |   |       |   |   +---dto
+|   |   |   |       |   |   +---entity
+|   |   |   |       |   |   \---mapper
+|   |   |   |       |   +---repository
+|   |   |   |       |   \---service
+|   |   |   |       |       \---impl
+|   |   |   |       \---service
+|   |   |   |           +---external_api
+|   |   |   |           \---impl
+|   |   |   \---db
+|   |   |       \---migration
+|   |   \---resources
+|   |       +---db
+|   |       |   \---migration
+|   |       +---static
+|   |       \---templates
+</pre>
+<button class="copy-button" onclick="copyToClipboard()"></button>
+</div>
+
 
 
 ### Database Schema
