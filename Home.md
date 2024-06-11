@@ -55,13 +55,6 @@ GreenThumb is an API-based platform designed to promote urban gardening, sustain
 ### Swagger
 - **springdoc-openapi-starter-webmvc-ui**: Integrates with Spring Boot to generate OpenAPI documentation for RESTful APIs.
 
-## Installation
-
-1. Clone the repository: `git clone https://github.com/Ibrahim-Asad/GreenThumb-RESTful-API.git`
-2. Navigate to the project directory.
-3. Build and run the application.
-4. Access the API documentation at [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html).
-
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
